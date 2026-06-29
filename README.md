@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hello, my name is Diwakar kumar. I am a 3rd-year B.Tech student in Information Technology from JIS College of Engineering. I have experience with programming languages such as C, Java, and Python, along with web technologies including HTML and CSS. I am interested in web development and data analytics, and I am continuously working on improving my technical skills and practical knowledge.
+Hello, my name is Diwakar kumar. I am a 4th-year B.Tech student in Information Technology from JIS College of Engineering. I have experience with programming languages such as C, Java, and Python, along with web technologies including HTML and CSS. I am interested in web development and data analytics, and I am continuously working on improving my technical skills and practical knowledge.
 
 
 ## 🌐 Socials:
